@@ -2,7 +2,7 @@
 
 ### 👋 Hi, I'm Younes
 
-French student based in **Toronto**, studying Computer Systems Technology – Networking @ **Centennial College**.
+French student based in **Toronto**, studying Computer Systems Technology – Networking @ **Centennial College**.  
 I came to Canada after an engineering degree in electrical and industrial computing, and I'm now building my path toward network engineering and cybersecurity.
 
 Outside of tech, I'm a **powerlifter** and have competed at the French national level. Same approach everywhere: show up, track progress, get a little better each week.
@@ -32,7 +32,8 @@ Outside of tech, I'm a **powerlifter** and have competed at the French national 
 
 | Repo | What's inside |
 |---|---|
-| [**networking-labs**](https://github.com/younes-mouhri/networking-labs) | Cisco switching, routing, VLANs, IPv4/IPv6, SSH. Physical gear and Packet Tracer. |
+| [**networking-labs**](https://github.com/younes-mouhri/networking-labs) | Cisco switching and routing, VLANs, IPv4/IPv6, DHCPv4, LACP EtherChannel, and network redundancy testing. Physical equipment and Packet Tracer. |
+| [**windows-server-labs**](https://github.com/younes-mouhri/windows-server-labs) | Windows Server infrastructure with Active Directory, DNS, DHCP, Group Policy, SMB/NTFS permissions, IIS, RDP, and WSUS configuration. |
 | [**system-scripting**](https://github.com/younes-mouhri/system-scripting) | PowerShell scripts for Windows administration and a [Python CLI](https://github.com/younes-mouhri/system-scripting/blob/main/python/04-system-network-admin/README.md) for directory inspection, hostname and port service lookups, and text reports. |
 
 ---
